@@ -1,5 +1,5 @@
 # TPDOMDR
-<img width="8908" height="3507" alt="fig2" src="https://github.com/user-attachments/assets/a464d7c2-8c0e-48a4-9369-d9cdfcf08cfc" />
+"C:\Users\97546\Desktop\IEEE TAI\IEEE Transv5\IEEE Transv5\withauthor\fig1.png"
 
 
 
