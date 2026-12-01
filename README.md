@@ -1,5 +1,6 @@
 # TPDOMDR
-<img width="2116" height="693" alt="fig1" src="https://github.com/user-attachments/assets/11345c0b-5d53-40e5-a83c-ac4642c271cb" />
+<img width="2116" height="778" alt="fig1" src="https://github.com/user-attachments/assets/a0810daf-7af6-41c1-b6cb-b94a30e75c63" />
+
 
 
 
