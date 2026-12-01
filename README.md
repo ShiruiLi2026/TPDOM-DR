@@ -1,5 +1,6 @@
 # TPDOMDR
-"C:\Users\97546\Desktop\IEEE TAI\IEEE Transv5\IEEE Transv5\withauthor\fig1.png"
+<img width="2116" height="693" alt="fig1" src="https://github.com/user-attachments/assets/11345c0b-5d53-40e5-a83c-ac4642c271cb" />
+
 
 
 
